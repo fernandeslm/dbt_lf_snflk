@@ -1,0 +1,31 @@
+
+{{ config(materialized='table') }}
+SELECT  
+        MATCH_EVENT_ID,
+        LOCATION_X,
+        LOCATION_Y,
+        REMAINING_MIN,
+        POWER_OF_SHOT,
+        KNOCKOUT_MATCH,
+        GAME_SEASON,
+        REMAINING_SEC,
+        DISTANCE_OF_SHOT,
+        IS_GOAL,
+        AREA_OF_SHOT,
+        SHOT_BASICS,
+        RANGE_OF_SHOT,
+        TEAM_NAME,
+        DATE_OF_GAME,
+        HOME_AWAY,
+        SHOT_ID_NUMBER,
+        LAT_LNG,
+        TYPE_OF_SHOT,
+        TYPE_OF_COMBINED_SHOT,
+        MATCH_ID,
+        TEAM_ID,
+        REMAINING_MIN_2,
+        POWER_OF_SHOT_2,
+        KNOCKOUT_MATCH_2,
+        REMAINING_SEC_2,
+        DISTANCE_OF_SHOT_2
+FROM {{ ref('yds_data_clean') }}
