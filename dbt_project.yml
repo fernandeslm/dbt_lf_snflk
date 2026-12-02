@@ -37,4 +37,5 @@ models:
 seeds:
   dbt_lf_snflk:
     yds_data:
+      +schema: RAW
       +quote_columns: true

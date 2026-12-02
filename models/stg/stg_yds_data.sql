@@ -28,4 +28,4 @@ SELECT
         KNOCKOUT_MATCH_2,
         REMAINING_SEC_2,
         DISTANCE_OF_SHOT_2
-FROM {{ ref('yds_data_clean') }}
+FROM {{ ref('yds_data') }}
