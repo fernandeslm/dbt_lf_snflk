@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_yds_data
+    description: "Staging model for the shot data seed."
+    columns:
+      - name: MATCH_ID
+        description: "Identifier for the match containing the shot."
+        data_tests:
+          - not_null
+
+      - name: TEAM_ID
+        description: "Identifier for the team recorded on each shot."
+        data_tests:
+          - not_null
+
+      - name: IS_GOAL
+        description: "Whether the shot was made; null when the outcome is unknown."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [0, 1]
